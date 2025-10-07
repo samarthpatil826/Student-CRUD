@@ -28,7 +28,7 @@ public class StudentUpdateOperation {
 			
 			sc.nextLine();
 			
-			System.out.println("What you have to update : 1.name, 2.age, 3.schoolname, 4.address");
+			System.out.println("What you have to update : 1.name, 2.age, 3.collegename, 4.address");
 			String set=sc.nextLine();
 			
 			PreparedStatement st;
@@ -61,11 +61,11 @@ public class StudentUpdateOperation {
 				
 				break;
 				
-           case "schoolname":
+           case "collegename":
 				
-				System.out.println("Enter the schoolname you want to update: ");
+				System.out.println("Enter the collegename you want to update: ");
 				String sn=sc.nextLine();
-				String q3="UPDATE student SET schoolname=? WHERE id=?";
+				String q3="UPDATE student SET collegename=? WHERE id=?";
 				st=con.prepareStatement(q3);
 				
 				st.setString(1, sn);

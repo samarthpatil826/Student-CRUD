@@ -40,7 +40,7 @@ public class StudentInsertOperation {
 				int age= sc.nextInt();
 				
 				sc.nextLine();
-				System.out.println("Enter school name: ");
+				System.out.println("Enter college name: ");
 				String sname=sc.nextLine();
 				
 //				sc.nextLine();

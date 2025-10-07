@@ -41,7 +41,7 @@ public class StudentReadOperation {
 				String sn=rs.getString(4);
 				String ad=rs.getString(5);
 				
-				System.out.print("id: "+i+" name: "+n+" age: "+a+" school name: "+sn+" address: "+ad);
+				System.out.print("id: "+i+" name: "+n+" age: "+a+" college name: "+sn+" address: "+ad);
 				System.out.println();
 			}
 			
