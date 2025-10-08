@@ -33,6 +33,8 @@ public class StudentDeleteOperation {
 			
 			System.out.println(temp+" Data Deleted");
 			
+			con.close();
+			
 		} 
 		
 		catch (Exception e) {
