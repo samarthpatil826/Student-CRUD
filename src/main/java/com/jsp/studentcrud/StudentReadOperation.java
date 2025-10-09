@@ -11,19 +11,17 @@ public class StudentReadOperation {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		try {
+		String url="jdbc:postgresql://localhost:5432/studentcrud";
+		String user="postgres";
+		String pass="root";
+		
+		try(Connection con = DriverManager.getConnection(url, user, pass); Scanner sc=new Scanner(System.in);) {
 			
-			String url="jdbc:postgresql://localhost:5432/studentcrud";
-			String user="postgres";
-			String pass="root";
-			
-			Connection con = DriverManager.getConnection(url, user, pass);
 			
 			String query="SELECT * FROM student Where id=?";
 			
 			PreparedStatement st = con.prepareStatement(query);
 			
-			Scanner sc=new Scanner(System.in);
 			
 			System.out.println("Enter the id: ");
 			int id=sc.nextInt();
@@ -46,7 +44,7 @@ public class StudentReadOperation {
 			}
 			
 			
-			con.close();
+			//con.close();
 			
 		} 
 		
