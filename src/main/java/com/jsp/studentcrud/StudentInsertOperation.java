@@ -10,19 +10,17 @@ public class StudentInsertOperation {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		try {
+		String url="jdbc:postgresql://localhost:5432/studentcrud";
+		String user="postgres";
+		String pass="root";
+		
+		try(Connection connect = DriverManager.getConnection(url, user, pass); Scanner sc=new Scanner(System.in);) {
 			
-			String url="jdbc:postgresql://localhost:5432/studentcrud";
-			String user="postgres";
-			String pass="root";
-			
-			Connection connect = DriverManager.getConnection(url, user, pass);
 			
 			String query= "INSERT Into student VALUES(?,?,?,?,?)";
 			
 			PreparedStatement st = connect.prepareStatement(query);
 			
-			Scanner sc=new Scanner(System.in);
 			
 			System.out.println("How many data you have to insert: ");
 			int n=sc.nextInt();
