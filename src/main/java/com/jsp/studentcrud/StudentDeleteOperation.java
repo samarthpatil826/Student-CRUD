@@ -10,11 +10,11 @@ public class StudentDeleteOperation {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
+		String url="jdbc:postgresql://localhost:5432/studentcrud";
+		String user="postgres";
+		String pass="root";
+		
 		try {
-			
-			String url="jdbc:postgresql://localhost:5432/studentcrud";
-			String user="postgres";
-			String pass="root";
 			
 			Connection con = DriverManager.getConnection(url, user, pass);
 			
