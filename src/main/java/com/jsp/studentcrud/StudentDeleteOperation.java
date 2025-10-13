@@ -14,13 +14,11 @@ public class StudentDeleteOperation {
 		String user="postgres";
 		String pass="root";
 		
-		try(Connection con = DriverManager.getConnection(url, user, pass);) {
+		try(Connection con = DriverManager.getConnection(url, user, pass); Scanner sc=new Scanner(System.in);) {
 			
 			String query="DELETE FROM student where id=?";
 			
 			PreparedStatement st = con.prepareStatement(query);
-			
-			Scanner sc=new Scanner(System.in);
 			
 			System.out.println("Enter id of student which you have to delete");
 			int temp=sc.nextInt();
@@ -31,7 +29,7 @@ public class StudentDeleteOperation {
 			
 			System.out.println(temp+" Data Deleted");
 			
-			con.close();
+//			con.close();
 			
 		} 
 		
