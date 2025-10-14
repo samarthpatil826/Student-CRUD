@@ -57,7 +57,6 @@ public class StudentInsertOperation {
 				
 				
 			}
-			connect.close();
 		} 
 		
 		catch (Exception e) {
