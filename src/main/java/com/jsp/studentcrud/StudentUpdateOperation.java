@@ -14,8 +14,9 @@ public class StudentUpdateOperation {
 		String user="postgres";
 		String pass="root";
 		
-		try(Connection con = DriverManager.getConnection(url, user, pass); Scanner sc=new Scanner(System.in);) {
+		try(Connection con = DriverManager.getConnection(url, user, pass);) {
 			
+			Scanner sc=new Scanner(System.in);
 			
 			System.out.println("Enter id of student which you have to update: ");
 			int temp=sc.nextInt();
@@ -86,6 +87,8 @@ public class StudentUpdateOperation {
 			}
 			
 			System.out.println(temp+" id "+set+ " is updated !!");
+			
+			sc.close();
 			
 		} 
 		
